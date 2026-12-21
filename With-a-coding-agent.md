@@ -15,15 +15,15 @@ claude plugin install seeitfail@seeitfail
 ## Other agents
 
 The skill is a plain `SKILL.md` in the open Agent Skills format, in
-[`skills/seeitfail`](https://github.com/Marshal-GG/seeitfail/blob/main/skills/seeitfail/SKILL.md). Agents that read that
-format can install it with:
+[`plugin/skills/seeitfail`](https://github.com/Marshal-GG/seeitfail/blob/main/plugin/skills/seeitfail/SKILL.md). Agents that
+read that format can install it with:
 
 ```sh
 npx skills add Marshal-GG/seeitfail
 ```
 
-You can also copy the `skills/seeitfail` folder into the folder your agent
-reads skills from.
+You can also copy the `plugin/skills/seeitfail` folder into the folder your
+agent reads skills from.
 
 ## What it does
 
